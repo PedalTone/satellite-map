@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:49:50.711261Z",
+  "generatedAt": "2026-12-18T22:03:02.084415Z",
   "presetName": "Space essentials",
   "satellites": [
     {
@@ -76,7 +76,7 @@
         "LAUNCH_DATE": "1990-04-24",
         "LAUNCH_SITE": "AFETR",
         "DECAY_DATE": "",
-        "PERIOD": 93.96,
+        "PERIOD": 93.95,
         "INCLINATION": 28.47,
         "APOGEE": 469,
         "PERIGEE": 466,
@@ -118,9 +118,9 @@
         "LAUNCH_DATE": "2016-11-19",
         "LAUNCH_SITE": "AFETR",
         "DECAY_DATE": "",
-        "PERIOD": 1436.08,
+        "PERIOD": 1436.09,
         "INCLINATION": 0.79,
-        "APOGEE": 35798,
+        "APOGEE": 35799,
         "PERIGEE": 35774,
         "RCS": 13.1623,
         "DATA_STATUS_CODE": "",
