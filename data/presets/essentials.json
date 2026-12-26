@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:58:29.355897Z",
+  "generatedAt": "2026-12-26T05:56:01.334735Z",
   "presetName": "Space essentials",
   "satellites": [
     {
@@ -176,20 +176,20 @@
       "omm": {
         "OBJECT_NAME": "SENTINEL-2A",
         "OBJECT_ID": "2015-028A",
-        "EPOCH": "2026-12-25T18:04:14.741760",
-        "MEAN_MOTION": 14.30820423,
-        "ECCENTRICITY": 0.000119,
+        "EPOCH": "2026-12-25T19:44:56.704992",
+        "MEAN_MOTION": 14.30820152,
+        "ECCENTRICITY": 0.0001188,
         "INCLINATION": 98.5631,
-        "RA_OF_ASC_NODE": 71.7881,
-        "ARG_OF_PERICENTER": 86.3136,
-        "MEAN_ANOMALY": 273.8183,
+        "RA_OF_ASC_NODE": 71.857,
+        "ARG_OF_PERICENTER": 86.6389,
+        "MEAN_ANOMALY": 273.493,
         "EPHEMERIS_TYPE": 0,
         "CLASSIFICATION_TYPE": "U",
         "NORAD_CAT_ID": 40697,
         "ELEMENT_SET_NO": 999,
-        "REV_AT_EPOCH": 60112,
-        "BSTAR": 9.3302e-05,
-        "MEAN_MOTION_DOT": 2.01e-06,
+        "REV_AT_EPOCH": 60113,
+        "BSTAR": 6.8628e-05,
+        "MEAN_MOTION_DOT": 1.36e-06,
         "MEAN_MOTION_DDOT": 0
       },
       "catalog": {

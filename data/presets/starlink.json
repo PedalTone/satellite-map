@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:58:45.190633Z",
+  "generatedAt": "2026-12-26T05:56:06.727231Z",
   "presetName": "Starlink sample",
   "satellites": [
     {
@@ -302,20 +302,20 @@
       "omm": {
         "OBJECT_NAME": "STARLINK-30405",
         "OBJECT_ID": "2023-141M",
-        "EPOCH": "2026-12-25T06:00:02.999808",
-        "MEAN_MOTION": 15.75546969,
-        "ECCENTRICITY": 8.742e-05,
-        "INCLINATION": 53.1597,
-        "RA_OF_ASC_NODE": 6.9973,
-        "ARG_OF_PERICENTER": 76.0363,
-        "MEAN_ANOMALY": 97.4919,
+        "EPOCH": "2026-12-25T20:00:01.999008",
+        "MEAN_MOTION": 15.76452739,
+        "ECCENTRICITY": 0.0001169,
+        "INCLINATION": 53.1591,
+        "RA_OF_ASC_NODE": 4.0925,
+        "ARG_OF_PERICENTER": 74.5962,
+        "MEAN_ANOMALY": 170.6485,
         "EPHEMERIS_TYPE": 0,
         "CLASSIFICATION_TYPE": "U",
         "NORAD_CAT_ID": 57851,
         "ELEMENT_SET_NO": 999,
-        "REV_AT_EPOCH": 587,
-        "BSTAR": 0.0064279447,
-        "MEAN_MOTION_DOT": 0.01118537,
+        "REV_AT_EPOCH": 561,
+        "BSTAR": 0.0069043,
+        "MEAN_MOTION_DOT": 0.01241583,
         "MEAN_MOTION_DDOT": 0
       },
       "catalog": {
