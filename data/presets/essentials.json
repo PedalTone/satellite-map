@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:40:26.613095Z",
+  "generatedAt": "2026-12-28T22:30:29.586719Z",
   "presetName": "Space essentials",
   "satellites": [
     {
@@ -119,7 +119,7 @@
         "LAUNCH_SITE": "AFETR",
         "DECAY_DATE": "",
         "PERIOD": 1436.12,
-        "INCLINATION": 0.8,
+        "INCLINATION": 0.81,
         "APOGEE": 35799,
         "PERIGEE": 35775,
         "RCS": 13.1623,
